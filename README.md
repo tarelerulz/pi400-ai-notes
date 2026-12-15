@@ -85,3 +85,14 @@ faster than realtime.
 
 These notes are MIT-licensed (see [LICENSE](LICENSE)). The models and tools
 they mention have their own licences.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [heart-tts](https://github.com/tarelerulz/heart-tts): fast offline Read Aloud text-to-speech for the Raspberry Pi
+- [hn-fast](https://github.com/tarelerulz/hn-fast): fast CPU build of the sanoTTS heart-nano voice for the Pi 4/400
+- [gpu-port-kit](https://github.com/tarelerulz/gpu-port-kit): tools and measured results for porting models to the Pi 4/400 GPU (Vulkan, V3D)
+- [pi-wake-word](https://github.com/tarelerulz/pi-wake-word): train a tiny wake-word model on your own voice on a Raspberry Pi
+- [pi-code](https://github.com/tarelerulz/pi-code): small dependency-free agent CLI for a local llama.cpp server
